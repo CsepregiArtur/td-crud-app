@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Laptop Gaming PRO",
+    "price": 4200,
+    "category": "Electronice Premium",
+    "stock": 8,
+    "description": "Laptop gaming高性能, Intel i9, 32GB RAM, RTX 4060",
+    "rating": 4.9,
+    "supplier": "TechZone PRO SRL",
+    "isAvailable": true,
+    "createdAt": "2026-04-29T09:46:24.189Z"
+  },
+  {
+    "id": 2,
+    "name": "Laptop Gaming PRO",
+    "price": 4200,
+    "category": "Electronice Premium",
+    "stock": 8,
+    "description": "Laptop gaming高性能, Intel i9, 32GB RAM, RTX 4060",
+    "rating": 4.9,
+    "supplier": "TechZone PRO SRL",
+    "isAvailable": true,
+    "createdAt": "2026-04-29T09:46:35.693Z"
+  }
+]
